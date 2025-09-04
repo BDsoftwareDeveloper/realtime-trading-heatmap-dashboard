@@ -1,0 +1,64 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+.env.*
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# ---- FastAPI / Uvicorn ----
+*.log
+*.pid
+
+# ---- Node / React (Vite) ----
+node_modules/
+dist/
+build/
+.npm/
+.vscode/
+.eslintcache
+.cache/
+*.local
+
+# ---- IDE / Editors ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+docker-compose.override.yml
+.docker/
+*.dockerfile
+*.tar
+*.img
+
+# ---- Coverage / Reports ----
+coverage/
+report.xml
+junit.xml
+*.out
+*.spec
+
+# ---- Misc ----
+*.lock
+yarn.lock
+package-lock.json

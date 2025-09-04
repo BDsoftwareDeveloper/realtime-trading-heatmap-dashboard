@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ---- Node / React (Vite) ----
+node_modules/
+dist/
+build/
+.npm/
+.eslintcache
+.cache/
+
+# ---- Git / VCS ----
+.git/
+.gitignore
+.dockerignore
+
+# ---- IDE / Editors ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Tests & Coverage ----
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+junit.xml
+report.xml
+
+# ---- Docker ----
+docker-compose.override.yml
+*.tar
+*.img
+.docker/
